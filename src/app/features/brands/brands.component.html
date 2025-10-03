@@ -1,0 +1,15 @@
+<section class="bg-gray-200 py-4">
+  <div class="container mx-auto">
+    <h1 class="text-center text-3xl">Brands</h1>
+    <div class="mt-8 grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-1">
+      @for (brand of brandLest; track brand._id ) {
+      <div class="brand">
+        <img [src]="brand.image" class="w-[150px]" [alt]="brand.name" />
+        <h2 class="text-2xl font-bold">{{ brand.name }}</h2>
+        <h3>{{ brand.slug }}</h3>
+      </div>
+
+      }
+    </div>
+  </div>
+</section>
